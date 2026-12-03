@@ -32,7 +32,8 @@ Using the AIDA (Attention, Interest, Desire, Action) framework, generate the fol
 - Keep the language simple, persuasive, and ready to copy-paste onto a website.
 - First, write a brief <thinking> block explaining your strategy for this specific cafe, and then provide the final copy.
 </constraints>
-3. AI Generated Output (Claude)
+
+##3. AI Generated Output (Claude)
 Strategy & Thinking
 <thinking> **Strategy for The Daily Grind**
 The core tension for this audience is that remote workers want two things that rarely coexist: a place that feels good and a place where work actually gets done. Most cafes give you one. Most co-working spaces give you the other. The Daily Grind's edge is delivering both, so the copy leans on that promise.
