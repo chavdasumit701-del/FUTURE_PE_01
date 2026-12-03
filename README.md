@@ -33,55 +33,55 @@ Using the AIDA (Attention, Interest, Desire, Action) framework, generate the fol
 - First, write a brief <thinking> block explaining your strategy for this specific cafe, and then provide the final copy.
 </constraints>
 
-##3. AI Generated Output (Claude)
-Strategy & Thinking
-<thinking> **Strategy for The Daily Grind**
+## 3. AI Generated Output (Claude)
+
+### Strategy & Thinking
+<thinking>
+**Strategy for The Daily Grind**
+
 The core tension for this audience is that remote workers want two things that rarely coexist: a place that feels good and a place where work actually gets done. Most cafes give you one. Most co-working spaces give you the other. The Daily Grind's edge is delivering both, so the copy leans on that promise.
 
 AIDA mapping:
-
-Attention: A headline that names the exact pain (distracting cafes, sterile offices) and the payoff in a few words.
-
-Interest: A sub-headline and intro paragraph that paint the scene: the light, the coffee, the focus. Specific sensory details beat vague adjectives.
-
-Desire: Service descriptions that lead with what the customer gets (focus, energy, a reason to stay) rather than features alone.
-
-Action: Two CTAs with low-friction, specific language, matched to two different intents: reserving a desk and ordering coffee.
+- Attention: A headline that names the exact pain (distracting cafes, sterile offices) and the payoff in a few words.
+- Interest: A sub-headline and intro paragraph that paint the scene: the light, the coffee, the focus. Specific sensory details beat vague adjectives.
+- Desire: Service descriptions that lead with what the customer gets (focus, energy, a reason to stay) rather than features alone.
+- Action: Two CTAs with low-friction, specific language, matched to two different intents: reserving a desk and ordering coffee.
 
 Local angle: Indiranagar is a creative, startup-heavy neighborhood, so I'm speaking to freelancers, founders, and designers who value taste. I'm keeping the tone energetic but not shouty, and avoiding the banned buzzwords entirely. Specifics (fast Wi-Fi, power at every seat, single-origin beans) do the persuading, not hype.
 </thinking>
 
-Website Copy
-1. Homepage
+### Website Copy
 
-Headline:
+**1. Homepage**
+
+**Headline:**
 Great Coffee. Real Focus. Your Best Work Day.
 
-Sub-headline:
+**Sub-headline:**
 Indiranagar's specialty coffee cafe built for people who get things done.
 
-Intro Paragraph:
+**Intro Paragraph:**
 Walk in, and the first thing you'll notice is the smell of freshly ground beans. The second is how calm it feels. At The Daily Grind, we've combined single-origin coffee, fast Wi-Fi, and a space designed to look good and work even better. Whether you're closing a deadline, meeting a client, or just need a great flat white and a quiet corner, there's a seat here with your name on it.
 
-2. Services
+**2. Services**
 
-Specialty Brews
+**Specialty Brews**
 Every cup starts with carefully sourced beans, roasted for flavour and brewed by baristas who care about the details. From a silky flat white to a bright pour-over, you get coffee that's worth slowing down for. Order one, and you'll taste why we never settle for "good enough."
 
-High-Speed Co-working Zone
+**High-Speed Co-working Zone**
 Fast Wi-Fi, a power socket at every seat, and comfortable chairs you can actually sit in for hours. Our dedicated work zone keeps the noise low and the focus high, so you can finish your to-do list instead of fighting for a charging point. Pick a daily pass or a monthly desk and settle in.
 
-Artisanal Bakery
+**Artisanal Bakery**
 Fresh-baked croissants, cookies, and savoury bites made in small batches every morning. They're the easy, satisfying fuel that gets you through a long work session without breaking your flow. Pair one with your coffee and call it a proper lunch break.
 
-3. Call-to-Action Section
+**3. Call-to-Action Section**
 
-Option A: Book a Workspace
-Headline: Your Desk Is Waiting.
-Body: Skip the hunt for a good seat. Reserve your spot at The Daily Grind and start your day with fast Wi-Fi, great coffee, and zero distractions.
-Button: Book My Desk
+**Option A: Book a Workspace**
+**Headline:** Your Desk Is Waiting.
+**Body:** Skip the hunt for a good seat. Reserve your spot at The Daily Grind and start your day with fast Wi-Fi, great coffee, and zero distractions.
+**Button:** Book My Desk
 
-Option B: Order Coffee Online
-Headline: Great Coffee, Wherever You Work.
-Body: Can't make it to Indiranagar today? Order your favourite brew and bakery treats online, and we'll have them ready fresh for pickup or delivery.
-Button: Order Now
+**Option B: Order Coffee Online**
+**Headline:** Great Coffee, Wherever You Work.
+**Body:** Can't make it to Indiranagar today? Order your favourite brew and bakery treats online, and we'll have them ready fresh for pickup or delivery.
+**Button:** Order Now
